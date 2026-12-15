@@ -1,0 +1,10 @@
+version: 2
+updates:
+  - package-ecosystem: "uv" # VERIFY exact string in the docs values table
+    directory: "/"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
