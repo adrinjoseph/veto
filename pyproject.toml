@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "veto"
+version = "0.1.0"
+description = "Verified Evidence & Traceable Output (VETO): Grounded PDF Q&A system."
+readme = "README.md"
+# Provisional Python floor (OPEN-4: finalized in Phase 0 based on wheel availability)
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Adrin Joseph K.J" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.8.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+markers = [
+    "unit: fast unit tests with no external services",
+    "integration: integration tests against external or local services",
+    "security: security and prompt-injection tests",
+]
