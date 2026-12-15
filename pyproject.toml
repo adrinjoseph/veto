@@ -9,7 +9,7 @@ description = "Verified Evidence & Traceable Output (VETO): Grounded PDF Q&A sys
 readme = "README.md"
 # Provisional Python floor (OPEN-4: finalized in Phase 0 based on wheel availability)
 requires-python = ">=3.12"
-license = { text = "MIT" }
+license = "MIT"
 authors = [{ name = "Adrin Joseph K.J" }]
 dependencies = []
 
