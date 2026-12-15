@@ -1,6 +1,6 @@
 version: 2
 updates:
-  - package-ecosystem: "uv" # VERIFY exact string in the docs values table
+  - package-ecosystem: "uv"
     directory: "/"
     schedule:
       interval: "weekly"
